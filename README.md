@@ -75,8 +75,8 @@ I learn by shipping: real tools, on real devices, for real people. From a full c
 
 <div align="center">
 
-<img src="https://github-readme-stats-sigma-five.vercel.app/api?username=BelaI1&show_icons=true&hide_border=true&bg_color=000000&title_color=f97316&icon_color=3b82f6&text_color=ffffff&ring_color=f97316" alt="GitHub stats" height="170"/>
-<img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=BelaI1&layout=compact&hide_border=true&bg_color=000000&title_color=f97316&text_color=ffffff" alt="Top languages" height="170"/>
+<img src="https://github-readme-stats-eight-theta.vercel.app/api?username=BelaI1&show_icons=true&hide_border=true&bg_color=000000&title_color=f97316&icon_color=3b82f6&text_color=ffffff&ring_color=f97316" alt="GitHub stats" height="170"/>
+<img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=BelaI1&layout=compact&hide_border=true&bg_color=000000&title_color=f97316&text_color=ffffff" alt="Top languages" height="170"/>
 
 <br/>
 
