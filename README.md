@@ -16,21 +16,21 @@
 
 ---
 
-## 👋 About Me
+## About Me
 
 I'm **Belal**, a student developer who builds **projects, applications, websites, and scripts** — and is always chasing **growth, excellence, and new ideas**.
 
-I learn by shipping: real tools, on real devices, for real people. From a full code editor that runs on a phone, to a lightweight browser with a Rust core, I care about software that is **fast, honest about how it works, and useful from day one**.
+I learn by shipping: real tools, on real devices, for real people. From a full code editor that runs on a phone, I care about software that is **fast, honest about how it works, and useful from day one**.
 
-- 🎓 Student, self-driven builder
-- 📱 Building for **Android** first — including students who don't have a laptop yet
-- 🦀 Exploring **Rust** for performance-critical cores
-- 🤖 Automating with **Python** scripts and bots
-- 🌱 Always learning something new
+- Student, self-driven builder
+- Building for **Android** first — including students who don't have a laptop yet
+- Exploring **Rust** for performance-critical cores
+- Automating with **Python** scripts and bots
+- Always learning something new
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 ### Languages
 
@@ -63,17 +63,16 @@ I learn by shipping: real tools, on real devices, for real people. From a full c
 
 ---
 
-## 🚀 Featured Projects
+## Featured Projects
 
 | Project | What it is | Stack |
 | --- | --- | --- |
 | **[Study Studio Code](https://github.com/BelaI1/study-studio-code)** · [Website](https://study-studiocode.rf.gd) | A full VS Code–style editor that runs **on Android** — local Code-OSS, Open VSX extensions, Python & Java toolchains built in. Made for students coding on a phone or school tablet. | Android · Code-OSS · Java · Python |
-| **Ferris Browser** *(private)* | A lightweight browser with a **Rust core** for Android, Windows, and Linux — system WebView rendering, tracker blocking, true-black dark theme, built to stay light on old 2 GB RAM devices. | Rust · Tauri · Android |
 | **[Blood بالعربي](https://blood-docs.rf.gd)** | An Arabic/English community guide to the new **Blood** programming language — 13 sections, examples, search, and a playground link. | HTML · CSS · JavaScript |
 
 ---
 
-## 📊 GitHub Stats
+## GitHub Stats
 
 <div align="center">
 
@@ -84,11 +83,15 @@ I learn by shipping: real tools, on real devices, for real people. From a full c
 
 <img src="https://streak-stats.demolab.com?user=BelaI1&hide_border=true&background=000000&ring=f97316&fire=ef4444&currStreakLabel=f97316&sideLabels=ffffff&dates=a3a3a3&currStreakNum=ffffff&sideNums=ffffff" alt="GitHub streak"/>
 
+<br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=BelaI1&bg_color=000000&color=ffffff&line=f97316&point=3b82f6&area=true&area_color=f97316&hide_border=true" alt="Contribution activity graph" width="100%"/>
+
 </div>
 
 ---
 
-## 🐍 Contribution Snake
+## Contribution Snake
 
 <div align="center">
 
@@ -104,8 +107,10 @@ I learn by shipping: real tools, on real devices, for real people. From a full c
 
 <div align="center">
 
-**Building in public, learning by shipping.** 🚀
+**Building in public, learning by shipping.**
 
 <sub>Black & white, with a spark of orange.</sub>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:f97316,100:3b82f6&height=90&section=footer" width="100%" alt=""/>
 
 </div>
