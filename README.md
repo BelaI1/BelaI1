@@ -68,7 +68,6 @@ I learn by shipping: real tools, on real devices, for real people. From a full c
 | Project | What it is | Stack |
 | --- | --- | --- |
 | **[Study Studio Code](https://github.com/BelaI1/study-studio-code)** · [Website](https://study-studiocode.rf.gd) | A full VS Code–style editor that runs **on Android** — local Code-OSS, Open VSX extensions, Python & Java toolchains built in. Made for students coding on a phone or school tablet. | Android · Code-OSS · Java · Python |
-| **[Blood بالعربي](https://blood-docs.rf.gd)** | An Arabic/English community guide to the new **Blood** programming language — 13 sections, examples, search, and a playground link. | HTML · CSS · JavaScript |
 
 ---
 
