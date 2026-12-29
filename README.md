@@ -68,6 +68,7 @@ I learn by shipping: real tools, on real devices, for real people. From a full c
 | Project | What it is | Stack |
 | --- | --- | --- |
 | **[Study Studio Code](https://github.com/BelaI1/study-studio-code)** · [Website](https://study-studiocode.rf.gd) | A full VS Code–style editor that runs **on Android** — local Code-OSS, Open VSX extensions, Python & Java toolchains built in. Made for students coding on a phone or school tablet. | Android · Code-OSS · Java · Python |
+| **[RuvaMusic](https://github.com/BelaI1/ruvamusic)** | A local-first **Android music player** with a **Rust core** — on-device Automix transitions with a transition editor, synced lyrics, Made for You mixes, and full Arabic/English support. | Android · Rust · Java |
 
 ---
 
